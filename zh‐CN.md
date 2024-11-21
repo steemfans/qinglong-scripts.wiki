@@ -1,1 +1,0 @@
-1. [安装青龙面板](https://github.com/steemfans/qinglong-scripts/wiki/%E5%AE%89%E8%A3%85%E9%9D%92%E9%BE%99%E9%9D%A2%E6%9D%BF)
